@@ -1,0 +1,129 @@
+2026-02-10T20:20:05.280+05:30  INFO 8120 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Starting StarterTemplateServiceApplication using Java 25.0.2 with PID 8120 (C:\Users\Siya\IdeaProjects\starterTemplateService\build\classes\java\main started by Siya in C:\Users\Siya\IdeaProjects\starterTemplateService)
+2026-02-10T20:20:05.283+05:30  INFO 8120 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : The following 1 profile is active: "prod"
+2026-02-10T20:20:05.996+05:30  INFO 8120 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-10T20:20:06.035+05:30  INFO 8120 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 23 ms. Found 0 JPA repository interfaces.
+2026-02-10T20:20:06.507+05:30  INFO 8120 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-10T20:20:06.523+05:30  INFO 8120 --- [starterTemplateService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-10T20:20:06.523+05:30  INFO 8120 --- [starterTemplateService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10T20:20:06.592+05:30  INFO 8120 --- [starterTemplateService] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1279 ms
+2026-02-10T20:20:06.860+05:30  INFO 8120 --- [starterTemplateService] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-10T20:20:06.910+05:30  INFO 8120 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-10T20:20:07.311+05:30  INFO 8120 --- [starterTemplateService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-10T20:20:07.340+05:30  INFO 8120 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-10T20:20:07.515+05:30  INFO 8120 --- [starterTemplateService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-10T20:20:07.517+05:30  INFO 8120 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-10T20:20:07.578+05:30  INFO 8120 --- [starterTemplateService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-10T20:20:08.505+05:30  INFO 8120 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-10T20:20:08.515+05:30  INFO 8120 --- [starterTemplateService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:20:08.620+05:30  WARN 8120 --- [starterTemplateService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-10T20:20:09.111+05:30  INFO 8120 --- [starterTemplateService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-02-10T20:20:09.206+05:30  INFO 8120 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-02-10T20:20:09.216+05:30  INFO 8120 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Started StarterTemplateServiceApplication in 4.324 seconds (process running for 4.759)
+2026-02-10T20:20:09.723+05:30  INFO 8120 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10T20:20:09.723+05:30  INFO 8120 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-10T20:20:09.724+05:30  INFO 8120 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-10T20:20:13.798+05:30  INFO 8120 --- [starterTemplateService] [http-nio-8080-exec-9] c.s.s.service.ActuatorHealthService      : Health status fetched successfully: UP
+2026-02-10T20:20:22.234+05:30  INFO 8120 --- [starterTemplateService] [http-nio-8080-exec-4] c.s.s.service.UserService                : Received request. requestId=7103b96e-99ab-48cf-8848-30bee1eb7209, userId=123, value=10
+2026-02-10T20:20:22.234+05:30  INFO 8120 --- [starterTemplateService] [http-nio-8080-exec-4] c.s.s.service.UserService                : Successfully processed requestId=7103b96e-99ab-48cf-8848-30bee1eb7209
+2026-02-10T20:36:04.304+05:30  INFO 8120 --- [starterTemplateService] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10T20:36:04.314+05:30  INFO 8120 --- [starterTemplateService] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-10T20:36:04.321+05:30  INFO 8120 --- [starterTemplateService] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:36:04.324+05:30  INFO 8120 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-10T20:36:04.327+05:30  INFO 8120 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-10T20:36:41.600+05:30  INFO 6152 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Starting StarterTemplateServiceApplication using Java 25.0.2 with PID 6152 (C:\Users\Siya\IdeaProjects\starterTemplateService\build\classes\java\main started by Siya in C:\Users\Siya\IdeaProjects\starterTemplateService)
+2026-02-10T20:36:41.602+05:30  INFO 6152 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : The following 1 profile is active: "test"
+2026-02-10T20:36:42.439+05:30  INFO 6152 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-10T20:36:42.478+05:30  INFO 6152 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 0 JPA repository interfaces.
+2026-02-10T20:36:43.026+05:30  INFO 6152 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-10T20:36:43.043+05:30  INFO 6152 --- [starterTemplateService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-10T20:36:43.044+05:30  INFO 6152 --- [starterTemplateService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10T20:36:43.103+05:30  INFO 6152 --- [starterTemplateService] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1463 ms
+2026-02-10T20:36:43.345+05:30  INFO 6152 --- [starterTemplateService] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-10T20:36:43.396+05:30  INFO 6152 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-10T20:36:43.891+05:30  INFO 6152 --- [starterTemplateService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-10T20:36:43.924+05:30  INFO 6152 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-10T20:36:44.114+05:30  INFO 6152 --- [starterTemplateService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-10T20:36:44.116+05:30  INFO 6152 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-10T20:36:44.168+05:30  INFO 6152 --- [starterTemplateService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-10T20:36:45.079+05:30  INFO 6152 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-10T20:36:45.096+05:30  INFO 6152 --- [starterTemplateService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:36:45.216+05:30  WARN 6152 --- [starterTemplateService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-10T20:36:45.795+05:30  INFO 6152 --- [starterTemplateService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-02-10T20:36:45.879+05:30  INFO 6152 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-02-10T20:36:45.887+05:30  INFO 6152 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Started StarterTemplateServiceApplication in 4.842 seconds (process running for 5.515)
+2026-02-10T20:36:46.189+05:30  INFO 6152 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10T20:36:46.189+05:30  INFO 6152 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-10T20:36:46.190+05:30  INFO 6152 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-10T20:36:58.501+05:30  INFO 6152 --- [starterTemplateService] [http-nio-8080-exec-7] c.s.s.service.UserService                : Received request. requestId=228cb9f9-cc88-4199-aefb-09ab153718c3, userId=123, value=10
+2026-02-10T20:36:58.502+05:30  INFO 6152 --- [starterTemplateService] [http-nio-8080-exec-7] c.s.s.service.UserService                : Successfully processed requestId=228cb9f9-cc88-4199-aefb-09ab153718c3
+2026-02-10T20:37:01.474+05:30  INFO 6152 --- [starterTemplateService] [http-nio-8080-exec-3] c.s.s.service.UserService                : Received request. requestId=30d7ad7f-4e48-413e-83c1-824231f50141, userId=123, value=10
+2026-02-10T20:37:01.474+05:30  INFO 6152 --- [starterTemplateService] [http-nio-8080-exec-3] c.s.s.service.UserService                : Successfully processed requestId=30d7ad7f-4e48-413e-83c1-824231f50141
+2026-02-10T20:37:10.861+05:30  INFO 6152 --- [starterTemplateService] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10T20:37:10.881+05:30  INFO 6152 --- [starterTemplateService] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-10T20:37:10.888+05:30  INFO 6152 --- [starterTemplateService] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:37:10.889+05:30  INFO 6152 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-10T20:37:10.891+05:30  INFO 6152 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-02-10T20:46:09.389+05:30  INFO 8996 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Starting StarterTemplateServiceApplication using Java 25.0.2 with PID 8996 (C:\Users\Siya\IdeaProjects\starterTemplateService\build\classes\java\main started by Siya in C:\Users\Siya\IdeaProjects\starterTemplateService)
+2026-02-10T20:46:09.392+05:30  INFO 8996 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : The following 1 profile is active: "test"
+2026-02-10T20:46:10.240+05:30  INFO 8996 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-10T20:46:10.285+05:30  INFO 8996 --- [starterTemplateService] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 34 ms. Found 0 JPA repository interfaces.
+2026-02-10T20:46:10.799+05:30  INFO 8996 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-10T20:46:10.818+05:30  INFO 8996 --- [starterTemplateService] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-10T20:46:10.819+05:30  INFO 8996 --- [starterTemplateService] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-10T20:46:10.885+05:30  INFO 8996 --- [starterTemplateService] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1445 ms
+2026-02-10T20:46:11.098+05:30  INFO 8996 --- [starterTemplateService] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-10T20:46:11.134+05:30  INFO 8996 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-10T20:46:11.537+05:30  INFO 8996 --- [starterTemplateService] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-10T20:46:11.595+05:30  INFO 8996 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-10T20:46:11.764+05:30  INFO 8996 --- [starterTemplateService] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-10T20:46:11.766+05:30  INFO 8996 --- [starterTemplateService] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-10T20:46:11.819+05:30  INFO 8996 --- [starterTemplateService] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-10T20:46:12.647+05:30  INFO 8996 --- [starterTemplateService] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-10T20:46:12.654+05:30  INFO 8996 --- [starterTemplateService] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:46:12.750+05:30  WARN 8996 --- [starterTemplateService] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-10T20:46:13.184+05:30  INFO 8996 --- [starterTemplateService] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-02-10T20:46:13.278+05:30  INFO 8996 --- [starterTemplateService] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-02-10T20:46:13.285+05:30  INFO 8996 --- [starterTemplateService] [main] c.s.s.StarterTemplateServiceApplication  : Started StarterTemplateServiceApplication in 4.333 seconds (process running for 4.943)
+2026-02-10T20:46:13.643+05:30  INFO 8996 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10T20:46:13.643+05:30  INFO 8996 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-10T20:46:13.644+05:30  INFO 8996 --- [starterTemplateService] [RMI TCP Connection(3)-192.168.0.8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-02-10T20:46:20.510+05:30  INFO 8996 --- [starterTemplateService] [http-nio-8080-exec-1] c.s.s.service.UserService                : Received request. requestId=756e3f2e-b824-4ace-9b51-963243bd6482, userId=123, value=10
+2026-02-10T20:46:20.510+05:30  INFO 8996 --- [starterTemplateService] [http-nio-8080-exec-1] c.s.s.service.UserService                : Successfully processed requestId=756e3f2e-b824-4ace-9b51-963243bd6482
+2026-02-10T20:46:50.347+05:30  INFO 8996 --- [starterTemplateService] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-10T20:46:50.361+05:30  INFO 8996 --- [starterTemplateService] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-02-10T20:46:50.367+05:30  INFO 8996 --- [starterTemplateService] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-10T20:46:50.368+05:30  INFO 8996 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-02-10T20:46:50.370+05:30  INFO 8996 --- [starterTemplateService] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

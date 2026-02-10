@@ -1,0 +1,36 @@
+server:
+  port: 8080
+
+
+
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    root: INFO
+
+  pattern:
+     console: "%d{yyyy-MM-dd HH:mm:ss} [%X{X-Request-Id}] %-5level %logger - %msg%n"
+
+
+  file:
+    name: logs/app.log
+

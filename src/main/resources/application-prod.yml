@@ -1,0 +1,21 @@
+server:
+  port: 1972
+
+
+spring:
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+
+logging:
+  level:
+    root: INFO
+
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%X{X-Request-Id}] %-5level %logger - %msg%n"
+
+
+  file:
+    name: logs/app.log
